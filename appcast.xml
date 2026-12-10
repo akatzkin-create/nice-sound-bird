@@ -26,7 +26,7 @@
       <sparkle:version>3.1</sparkle:version>
       <sparkle:shortVersionString>3.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
-      <pubDate>Fri, 11 Dec 2026 00:34:43 +0800</pubDate>
+      <pubDate>Fri, 11 Dec 2026 00:57:35 +0800</pubDate>
       <description><![CDATA[• 自動檢查更新：背景定時查詢更新庫，有新版會彈原生提示；下載、驗簽、安裝、重開全部自動，用戶只需撳一次「安裝更新」。
 • 手動檢查更新：頂欄多咗「檢查更新」掣（英文介面係 Check updates），隨時可以自己查。
 • 安裝包改用 Inno Setup：裝喺使用者目錄、唔使管理員權限，自帶卸載器；更新時會自動關閉舊程式再重開。
