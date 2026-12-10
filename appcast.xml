@@ -22,21 +22,19 @@
     <link>https://github.com/&lt;你的帳號&gt;/&lt;repo&gt;</link>
 
     <item>
-      <title>靚聲鳥 3.1</title>
-      <sparkle:version>3.1</sparkle:version>
-      <sparkle:shortVersionString>3.1</sparkle:shortVersionString>
+      <title>靚聲鳥 3.2</title>
+      <sparkle:version>3.2</sparkle:version>
+      <sparkle:shortVersionString>3.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
-      <pubDate>Fri, 11 Dec 2026 00:57:35 +0800</pubDate>
-      <description><![CDATA[• 自動檢查更新：背景定時查詢更新庫，有新版會彈原生提示；下載、驗簽、安裝、重開全部自動，用戶只需撳一次「安裝更新」。
-• 手動檢查更新：頂欄多咗「檢查更新」掣（英文介面係 Check updates），隨時可以自己查。
-• 安裝包改用 Inno Setup：裝喺使用者目錄、唔使管理員權限，自帶卸載器；更新時會自動關閉舊程式再重開。
-• 更新檔有數碼簽名：每次更新都要通過 EdDSA 驗簽，簽名不對一律拒絕安裝。
-• 中英切換補齊：彩蛋同多謝文案直接以當前語言輸出；歌單每行狀態（例如「自動配對（時長差 4 秒）」）切換語言會即時跟住轉。]]></description>
+      <pubDate>Fri, 11 Dec 2026 01:11:06 +0800</pubDate>
+      <description><![CDATA[• 修正：自動更新真正生效。之前打包版本初始化 WinSparkle 用咗背景執行緒，會拋 WrongThreadError，頂欄一撳「檢查更新」就出「更新元件未載入」；現已改為主執行緒初始化，實測登錄檔成功寫入 CheckForUpdates / UpdateInterval。
+• 改回資料夾模式打包（onedir）：啟動由 5 秒縮短到 3 秒，唔使每次解壓 22 MB 落 temp。
+• 安裝包體積縮細：23.6 MB → 20.7 MB。]]></description>
       <enclosure
-        url="https://github.com/akatzkin-create/nice-sound-bird/releases/download/v3.1/NiceSoundBirdSetup-3.1.exe"
+        url="https://github.com/akatzkin-create/nice-sound-bird/releases/download/v3.2/NiceSoundBirdSetup-3.2.exe"
         sparkle:installerArguments="/SILENT /SP- /NOICONS"
-        sparkle:edSignature="9Eg1VbIuyKyMXCQX4EblI+mFvbsAW6Ka0fWnnOJ7oNf53VjI/GdhFpvOO2xSO4i8fwHF/MWKaF5tiylf7xK/CQ=="
-        length="24744036"
+        sparkle:edSignature="DigJuwv5ODJJBVXIx1iBGQPX3eiQ+qoIN3mb/ZZVzuST6AaWg4OPZ0vQ+yHgK+03uenwBMjL4rAnRiU5bivpCQ=="
+        length="21739538"
         type="application/octet-stream" />
     </item>
 
