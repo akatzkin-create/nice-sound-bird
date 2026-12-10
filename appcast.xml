@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  靚聲鳥 Nice Sound Bird — WinSparkle 更新庫（正式用）
+  ─────────────────────────────────────────────
+  放喺公開 https 網址，例如：
+    https://raw.githubusercontent.com/<帳號>/<repo>/main/appcast.xml
+  再喺 app.py 填 UPDATE_FEED_URL 同一個網址。
+
+  每次出更新只要改呢個 <item>：
+    sparkle:version → 純數字新版本（一定要大過用戶手上版本，例如 3.1）
+    url             → 新 Setup.exe 嘅 GitHub Release 直連
+    pubDate         → 出更新日期
+    sparkle:edSignature / length → 由 python make_setup.py 自動印出，直接貼
+
+  ⚠️ url 同 edSignature 一定要對應同一個檔案；重新簽名就要重新貼。
+-->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>靚聲鳥 Nice Sound Bird</title>
+    <description>最新版本更新</description>
+    <language>zh-HK</language>
+    <link>https://github.com/&lt;你的帳號&gt;/&lt;repo&gt;</link>
+
+    <item>
+      <title>靚聲鳥 3.1</title>
+      <sparkle:version>3.1</sparkle:version>
+      <sparkle:shortVersionString>3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
+      <pubDate>Fri, 11 Dec 2026 00:34:43 +0800</pubDate>
+      <description><![CDATA[• 自動檢查更新：背景定時查詢更新庫，有新版會彈原生提示；下載、驗簽、安裝、重開全部自動，用戶只需撳一次「安裝更新」。
+• 手動檢查更新：頂欄多咗「檢查更新」掣（英文介面係 Check updates），隨時可以自己查。
+• 安裝包改用 Inno Setup：裝喺使用者目錄、唔使管理員權限，自帶卸載器；更新時會自動關閉舊程式再重開。
+• 更新檔有數碼簽名：每次更新都要通過 EdDSA 驗簽，簽名不對一律拒絕安裝。
+• 中英切換補齊：彩蛋同多謝文案直接以當前語言輸出；歌單每行狀態（例如「自動配對（時長差 4 秒）」）切換語言會即時跟住轉。]]></description>
+      <enclosure
+        url="https://github.com/akatzkin-create/nice-sound-bird/releases/download/v3.1/NiceSoundBirdSetup-3.1.exe"
+        sparkle:installerArguments="/SILENT /SP- /NOICONS"
+        sparkle:edSignature="9Eg1VbIuyKyMXCQX4EblI+mFvbsAW6Ka0fWnnOJ7oNf53VjI/GdhFpvOO2xSO4i8fwHF/MWKaF5tiylf7xK/CQ=="
+        length="24744036"
+        type="application/octet-stream" />
+    </item>
+
+  </channel>
+</rss>
